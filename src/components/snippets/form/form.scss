@@ -1,0 +1,33 @@
+.features-card {
+  padding: var(--sp-8);
+  border-radius: var(--sp-8);
+
+  background-color: var(--neutral-100);
+  box-shadow: 0px 7.77px 16px 0px rgba(0, 0, 0, 0.05), 0px 3px 3px 0px rgba(0, 0, 0, 0.1), 0px -8px 0px 0px rgba(0, 0, 0, 0.05) inset, 0px 0px 0px 0px rgba(255, 255, 255, 0.6) inset
+}
+
+@media screen and (max-width:767px) {
+
+  .features-card,
+  .choose-us .features-card {
+    padding: var(--sp-6d5);
+
+  }
+}
+.contact-area-contact-page .contact-formfield input, .contact-area-contact-page .contact-formfield .nice-select, .custom-field {
+    width: 100%;
+    height: 40px;
+    border: none;
+    border-bottom: 1px solid var(--neutral-300);
+    outline: none;
+    border-radius: 0 !important;
+    background-color: transparent;
+    transition: all 0.5s;
+    color: #09090b61;
+    padding: var(--sp-0d5);
+}
+.features-card label {
+    font-size: clamp(var(--text-sm), 1.052vw, var(--text-base));
+    line-height: 1.7;
+    font-weight: var(--font-body-weight);
+}

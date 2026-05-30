@@ -1,0 +1,129 @@
+/* Start Footer  */
+.rr-bg-footer {
+  background: var(--bg-color);
+}
+
+.footer-main h2 {
+  font-size: 36px;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+#footer .input-wrapper {
+  position: relative;
+  border-bottom: 2px solid var(--neutral-700);
+  padding-bottom: 5px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.footer-nav li {
+  margin-bottom: var(--sp-2);
+}
+
+.footer-nav li a {
+  position: relative;
+  text-decoration: none;
+}
+
+.footer-nav li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 0;
+  height: 1px;
+  background: currentColor;
+  transition: width 0.3s ease;
+}
+
+.footer-nav li a:hover::after,
+.footer-nav li a:focus::after {
+  width: 100%;
+}
+
+.footer-area6-main {
+  color: var(--neutral-700);
+}
+
+#footer .form-control-minimal {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  font-size: var(--text-lg);
+  color: var(--neutral-700);
+  padding: var(--sp-0d5);
+  width: 100%;
+}
+
+#footer .form-control-minimal:focus-visible {
+  background: transparent !important;
+  border: none !important;
+}
+
+#footer .form-control-minimal::placeholder {
+  color: rgba(0, 0, 0, 0.4);
+}
+
+#footer .submit-arrow {
+  background: transparent;
+  border: none;
+  padding: 0 10px;
+  transition: transform 0.2s ease;
+}
+
+#footer .submit-arrow:hover {
+  transform: translateX(5px);
+}
+
+#footer .checkbox-label {
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+#footer .col-lg-5 h2 {
+  font-size: 3rem;
+  line-height: 1.2;
+  font-weight: 200;
+}
+
+#footer .legal-text {
+  font-size: 0.85rem;
+  margin-top: 25px;
+}
+
+#footer .legal-text a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Custom Checkbox Color */
+#footer .form-check-input {
+  background-color: transparent;
+  border: 1.5px solid var(--neutral-700);
+  border-radius: 0;
+  width: 1.2rem;
+  height: 1.2rem;
+}
+
+@media (max-width: 991px) {
+  #footer .newsletter-title {
+    margin-bottom: 40px;
+  }
+
+  #footer .form-control-minimal {
+    font-size: 1.8rem;
+  }
+}
+
+.faq-button {
+  text-align: left;
+}
+
+.footer-area4-widget p,
+.footer-area4-widget a {
+  font-size: var(--text-sm);
+}
+
+/* End of Footer */

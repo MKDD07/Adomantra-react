@@ -1,0 +1,136 @@
+
+.feature-strip {
+  background: var(--primary-color);
+  color: #fff;
+  padding: 60px;
+  border-radius: var(--sp-8);
+  align-items: center;
+}
+.footer-strip.features-card {
+  background: var(--primary-color);
+}
+.feature-strip h3
+{
+  color: var(--neutral-200);
+}
+/*
+.footer-info-strip::before {
+  content: "";
+  pointer-events: none;
+  mix-blend-mode: overlay;
+  -webkit-mask-composite: xor;
+  -webkit-mask-source-type: auto, auto;
+  -webkit-mask-composite: xor;
+  -webkit-mask-source-type: auto, auto;
+  background: linear-gradient(12deg, #ffffff1a 10%, #fff3 50%, #ffffff1a 90%);
+  padding: 2px;
+  -webkit-mask-image: linear-gradient(#fff 0 0), linear-gradient(#fff 0 0);
+  mask-image: linear-gradient(#fff 0 0), linear-gradient(#fff 0 0);
+  -webkit-mask-position: 0 0, 0 0;
+  mask-position: 0 0, 0 0;
+  -webkit-mask-size: auto, auto;
+  mask-size: auto, auto;
+  -webkit-mask-repeat: repeat, repeat;
+  mask-repeat: repeat, repeat;
+  -webkit-mask-clip: content-box, padding-box;
+  mask-clip: content-box, padding-box;
+  -webkit-mask-origin: content-box, padding-box;
+  mask-origin: content-box, padding-box;
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  -webkit-mask-source-type: auto, auto;
+  mask-mode: match-source, match-source;
+}
+*/
+@media (max-width: 575px) {
+  .footer-info-strip, .feature-strip {
+    padding: 20px;
+  }
+}
+
+.footer-heading {
+  font-size: var(--text-2xl);
+  color: var(--neutral-200);
+  line-height: 1.2;
+}
+
+.info-inner-grid p {
+  opacity: 0.8;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* === Bouncing Balls animation for feature strip === */
+.feature-strip {
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+
+  /* Keep content above the balls */
+  & > div:not(.bounce-ball) {
+    position: relative;
+    z-index: 2;
+  }
+
+  .bounce-ball {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .bounce-ball-1 {
+    width: 150px;
+    height: 150px;
+    top: -40px;
+    left: -20px;
+    background: var(--neutral-300);
+    opacity: 0.2;
+    animation: ballBounce1 16s infinite alternate ease-in-out;
+  }
+
+  .bounce-ball-2 {
+    width: 250px;
+    height: 250px;
+    bottom: -80px;
+    right: -30px;
+    background: var(--neutral-300);
+    opacity: 0.3;    animation: ballBounce2 22s infinite alternate ease-in-out;
+  }
+}
+
+@keyframes ballBounce1 {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+  25% {
+    transform: translate(150px, 30px) scale(1.1);
+  }
+  50% {
+    transform: translate(80px, -20px) scale(0.9);
+  }
+  75% {
+    transform: translate(-40px, 40px) scale(1.05);
+  }
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+}
+
+@keyframes ballBounce2 {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+  30% {
+    transform: translate(-200px, -40px) scale(0.95);
+  }
+  65% {
+    transform: translate(-100px, 30px) scale(1.15);
+  }
+  85% {
+    transform: translate(80px, -30px) scale(0.9);
+  }
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+}

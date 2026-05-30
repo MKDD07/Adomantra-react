@@ -1,0 +1,9 @@
+.global-accordion-item .faq-button,
+.global-accordion-item p {
+  padding: var(--sp-6) var(--sp-4);
+  border-bottom: 1px solid var(--neutral-300);
+}
+.accordion-button
+{
+  font-weight: 400;
+}

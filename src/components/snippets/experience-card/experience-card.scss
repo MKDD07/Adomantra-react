@@ -1,0 +1,73 @@
+.ado-dark {
+    color: var(--neutral-100) !important;
+    border-color: var(--neutral-800) !important;
+    background: linear-gradient(0deg, var(--neutral-900, #18181B), var(--neutral-900, #18181B)), radial-gradient(62.56% 62.56% at 28.14% -10.42%, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0) 100%);
+    box-shadow: 0px 7.77px 2.21px 0px rgba(0, 0, 0, 0.0588235294), 0px 3px 3px 0px rgba(0, 0, 0, 0.1019607843), 0px -8px 0px 0px #111111 inset, 0px 4px 0px 0px rgba(255, 255, 255, 0.1019607843) inset;
+}
+
+.experience-section .features-item,
+.experience-section .funfact-card {
+  border-radius: 16px;
+  padding: 30px 24px;
+  text-align: left;
+  border: 1px solid var(--neutral-800);
+  background: var(--neutral-900);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+
+  &:hover {
+    transform: translateY(-5px);
+  }
+}
+
+.funfact-swiper-pagination {
+  margin-top: 20px;
+  text-align: center;
+}
+
+/* Start of Information */
+.experience-section .number {
+  font-size: 50px;
+  font-weight: 310;
+  line-height: 1;
+  letter-spacing: -0.07em;
+  color: var(--neutral-100);
+  margin-top: 14px;
+}
+
+.experience-section i {
+  font-size: 32px;
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  color: white;
+  opacity: 0.25;
+}
+
+.gradient-text-animated {
+  background: linear-gradient(90deg,
+      #392D69 0%,
+      #B57BEE 25%,
+      #F962A0 50%,
+      #392D69 100%);
+
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  animation: shine 3s linear infinite;
+}
+
+@keyframes shine {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  100% {
+    background-position: 200% 50%;
+  }
+}
+
+/* End of Information */

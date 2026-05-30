@@ -1,0 +1,58 @@
+
+/* Start of Testimoninals */
+.testimonial-face-pexels {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.testimonial-review-logo img {
+  width: 100px;
+  position: absolute;
+  top: 0;
+  right: 0;
+  margin: 20px;
+  opacity: 50%;
+}
+
+.testimonial-area4__card-items-mentor-items-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.testimonial-area4__card-items-content-subtitle {
+  color: #171717;
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: var(--font-body-weight);
+  line-height: 153.846%;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  padding: 20px 10px;
+  width: 100%;
+}
+
+.testimonial-area4__controls {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+#testimonials-section {
+  .swiper-slide {
+    height: auto !important;
+  }
+  .features-card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+/* End of Testimoninals */
